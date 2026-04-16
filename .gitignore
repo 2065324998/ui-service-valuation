@@ -1,0 +1,31 @@
+#Svelte kit build files
+build/
+.svelte-kit/
+
+#Development files
+.env
+users_database.db
+#Used when hosting the server locally behind a proxy
+key.pem
+cert.pem
+
+#IDE related folders
+.vscode
+.idea
+
+#can be created by build scripts
+__pycache__/
+
+#Mac related folders
+.DS_Store
+
+
+#npm
+node_modules/
+
+
+#AWS installer
+AWSCLIV2.pkg
+
+.npmrc
+*.key
